@@ -241,31 +241,31 @@ python3 SpectreV3.py --demo
   
 <br>
 
-Скан реальной цели
+Скан реальной цели (Учебный полигон)
 
 ```bash
-python3 SpectreV3.py http://ЛЕГАЛЬНАЯ_ЦЕЛЬ
+python3 SpectreV3.py http://juice-shop.herokuapp.com
 ```
 <br>
 
 С коллаборатором (ловля callback'ов)
 
 ```bash
-python3 SpectreV3.py http://ЛЕГАЛЬНАЯ_ЦЕЛЬ --collab
+python3 SpectreV3.py http://juice-shop.herokuapp.com --collab
 ```
 <br>
 
 Только разведка
 
 ```bash
-python3 SpectreV3.py http://ЛЕГАЛЬНАЯ_ЦЕЛЬ --no-fuzz --no-secrets --no-ssrf
+python3 SpectreV3.py http://juice-shop.herokuapp.com --no-fuzz --no-secrets --no-ssrf
 ```
 <br>
 
 С авторизацией
 
 ```bash
-python3 SpectreV3.py "http://ЛЕГАЛЬНАЯ_ЦЕЛЬ/vulnerabilities/sqli/?id=1" --cookie "PHPSESSID=xxx; security=low"
+python3 SpectreV3.py "http://juice-shop.herokuapp.com/vulnerabilities/sqli/?id=1" --cookie "PHPSESSID=xxx; security=low"
 ```
 <br>
 

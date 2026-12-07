@@ -244,28 +244,28 @@ python3 SpectreV3.py --demo
 Скан реальной цели
 
 ```bash
-python3 SpectreV3.py http://target.com
+python3 SpectreV3.py http://ЛЕГАЛЬНАЯ_ЦЕЛЬ
 ```
 <br>
 
 С коллаборатором (ловля callback'ов)
 
 ```bash
-python3 SpectreV3.py http://target.com --collab
+python3 SpectreV3.py http://ЛЕГАЛЬНАЯ_ЦЕЛЬ --collab
 ```
 <br>
 
 Только разведка
 
 ```bash
-python3 SpectreV3.py http://target.com --no-fuzz --no-secrets --no-ssrf
+python3 SpectreV3.py http://ЛЕГАЛЬНАЯ_ЦЕЛЬ --no-fuzz --no-secrets --no-ssrf
 ```
 <br>
 
 С авторизацией
 
 ```bash
-python3 SpectreV3.py "http://target.com/vulnerabilities/sqli/?id=1" --cookie "PHPSESSID=xxx; security=low"
+python3 SpectreV3.py "http://ЛЕГАЛЬНАЯ_ЦЕЛЬ/vulnerabilities/sqli/?id=1" --cookie "PHPSESSID=xxx; security=low"
 ```
 <br>
 

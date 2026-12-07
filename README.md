@@ -17,7 +17,7 @@
 **Один скрипт. Тридцать модулей. Полный спектр.**
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-red?style=for-the-badge)](https://github.com/Axe1592-code/SPECTREv3/blob/main/LICENSE)
 [![Version](https://img.shields.io/badge/version-3.0-ff3860?style=for-the-badge)](https://github.com/Axe1592-code/SPECTREv3)
 [![Lines](https://img.shields.io/badge/lines-1800%2B-00d4ff?style=for-the-badge)](https://github.com/Axe1592-code/SPECTREv3)
 [![Modules](https://img.shields.io/badge/modules-30-9b59b6?style=for-the-badge)](https://github.com/Axe1592-code/SPECTREv3)

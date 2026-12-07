@@ -36,10 +36,12 @@
 
 **This tool is provided for educational purposes and authorized security testing only.**
 
-Использование разрешено **только** против систем, на которые у вас есть **письменное разрешение**:
-- Собственные стенды и лаборатории (DVWA, vulhub, HTB, THM)
-- Bug bounty в рамках scope
-- Пентест по договору
+Разрешено использовать **только** против:
+- собственных стендов и лабораторий (DVWA, vulhub, HTB, THM, встроенный `--demo`)
+- легальных публичных стендов (testphp.vulnweb.com, demo.testfire.net, OWASP Juice Shop)
+- систем, на которые у вас есть **письменное разрешение** (bug bounty в рамках scope, пентест по договору)
+
+**Запрещено** использовать против любых систем без явного разрешения. это незаконно и преследуется по закону.
 
 **The author assumes no liability for any misuse or damage caused by this tool.**
 Автор не несет ответственности за любое использование инструмента третьими лицами.

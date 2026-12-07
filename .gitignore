@@ -1,0 +1,102 @@
+# SPECTRE — .gitignore
+
+# результаты сканов
+spectre_out/
+*.json
+*.md
+*.html
+!README.md
+!SECURITY.md
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# виртуальные окружения
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# macOS / Windows
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# логи и временные файлы
+*.log
+*.tmp
+*.bak
+*.pid
+*.seed
+*.pid.lock
+
+# тесты и покрытие
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# mypy / ruff
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# jupyter
+.ipynb_checkpoints/
+
+# секреты и ключи
+secrets.json
+credentials.json
+*.pem
+*.key
+*.crt
+
+# docker
+docker-compose.override.yml
+
+# прочее
+*.sqlite
+*.db
+node_modules/
